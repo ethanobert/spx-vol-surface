@@ -1,0 +1,13 @@
+# Environnements virtuels
+bsm_env/
+.venv/
+venv/
+
+# Cotations brutes de Yahoo et résultats dérivés : non publiés
+data/
+outputs/
+
+# Fichiers temporaires
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
